@@ -43,18 +43,35 @@ Las páginas obligatorias para esta entrega son Inicio y Contacto. También se d
 
 El tema que se utilice finalmente debe quedar activo y el diseño debe visualizarse correctamente.
 
-## 4. Cambios respecto de la Sumativa 2
+## Registro de cambios del proyecto Studio Milano
 
-Qué cambié Qué había antes Por qué Evidencia
-Hosting de publicación Se había considerado WordPress sin confirmar el entorno final. La entrega debe quedar publicada en InfinityFree. Captura del panel de InfinityFree y sitio publicado.
-Plataforma de trabajo Se identificó un sitio de WordPress.com. Se necesitaba trabajar con WordPress instalado en InfinityFree. Captura del escritorio de WordPress.
-Tema Se instaló Studio Milano - Stitch Exact. Mantener la identidad visual del prototipo. Captura del tema activo.
-Contenido Se crearon páginas principales del sitio. Cumplir con la estructura solicitada. Captura de las 16 páginas publicadas.
-Blog Se incorporó la sección Blog y contenido de artículo. Dar contenido a la sección de noticias. Captura del artículo publicado.
-Política de privacidad Se creó y publicó la página. Incorporar la política solicitada. Captura del editor y estado publicado.
-Menú de navegación Se configuró el Menú Principal Studio Milano. Facilitar el acceso a las secciones. Captura del personalizador.
-Visualización de páginas Algunas páginas redirigen a Inicio. Es necesario corregir la navegación antes de la entrega. Capturas de las pruebas realizadas.
-Entradas de blog Falta comprobar que existan tres entradas publicadas. Cumplir el requisito de la evaluación. Pendiente de captura.
+Qué cambié	Qué había antes	Por qué	Evidencia
+Hosting de publicación	Se había considerado WordPress sin confirmar el entorno final.	La entrega debía quedar publicada en InfinityFree, según las indicaciones de la evaluación.	Sitio publicado: https://issidorabelenn.ct.ws
+Plataforma de trabajo	Se había identificado un sitio de WordPress.com.	Se decidió trabajar con WordPress instalado en InfinityFree para cumplir con el hosting solicitado.	Captura del escritorio de WordPress.
+Tema	Se utilizaba una configuración inicial del sitio.	Se instaló el tema personalizado Studio Milano - Stitch Exact para mantener la identidad visual del prototipo.	Captura del tema activo.
+Contenido	El sitio no tenía todas las secciones organizadas.	Se crearon y publicaron las páginas principales para completar la estructura del proyecto.	Captura de las páginas publicadas en WordPress.
+Blog	No estaba comprobada la cantidad de entradas publicadas.	Se incorporó la sección Blog para cumplir con los requisitos de contenido.	Captura del artículo del blog.
+Política de privacidad	No estaba publicada como página independiente.	Se creó y publicó una página de Política de privacidad.	Captura de la página publicada.
+Menú de navegación	El menú no mostraba todas las secciones necesarias.	Se añadieron enlaces a las páginas principales para facilitar la navegación.	Captura del menú principal.
+Visualización de páginas	Algunas páginas redirigían a la página de inicio.	Se realizaron pruebas para identificar y corregir el problema de navegación.	Capturas de las pruebas realizadas.
+Entradas del blog	Falta verificar que existan tres entradas publicadas.	Se debe cumplir con el requisito de tres publicaciones para la evaluación.	Pendiente de verificación.
+
+Estado actual del proyecto
+
+* [x]	Hosting en InfinityFree.
+* [x]	WordPress instalado y funcionando.
+* [x]	Tema Studio Milano - Stitch Exact instalado y activo.
+* [x]	Páginas principales creadas.
+* [x]	Política de privacidad publicada.
+* [x]	Menú principal configurado.
+* [ ]	Corregir la redirección de algunas páginas.
+* [ ]	Verificar las tres entradas del blog.
+* [ ]	Comprobar el diseño adaptable a dispositivos móviles.
+* [ ]	Completar las evidencias de la entrega.
+
+Sitio web del proyecto: https://issidorabelenn.ct.ws
+
+Nota: El proyecto se encuentra en proceso de revisión y corrección para completar todos los requisitos de la evaluación.
 
 ## 5. Plan B
 
