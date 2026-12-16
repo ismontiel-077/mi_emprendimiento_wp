@@ -45,14 +45,16 @@ El tema que se utilice finalmente debe quedar activo y el diseño debe visualiza
 
 ## 4. Cambios respecto de la Sumativa 2
 
-| Qué cambié | Qué había antes | Por qué | Evidencia |
-|---|---|---|---|
-| Hosting de publicación | Se había considerado WordPress sin dejar confirmado el entorno final. | La entrega debe quedar publicada en InfinityFree, como solicita la evaluación. | Pendiente de captura. |
-| Plataforma de trabajo | Se identificó un sitio de WordPress.com, pero no corresponde al hosting solicitado. | Para evitar entregar un sitio en una plataforma distinta a la indicada por la profesora. | Pendiente de captura. |
-| Tema | Se mantiene la idea de un tema personalizado Studio Milano, con un tema gratuito como alternativa. | Para asegurar que el sitio pueda quedar funcionando y con un tema activo. | Pendiente de captura. |
-| Contenido | Se mantienen las páginas principales y se agregan tres entradas de blog como requisito de entrega. | Para cumplir con los elementos solicitados en la evaluación. | Pendiente de capturas. |
-
-**Decisión:** continuar con el proyecto Studio Milano en InfinityFree. No se considera un cambio de emprendimiento ni de diseño; se ajusta el entorno de publicación para cumplir con la evaluación.
+Qué cambié Qué había antes Por qué Evidencia
+Hosting de publicación Se había considerado WordPress sin confirmar el entorno final. La entrega debe quedar publicada en InfinityFree. Captura del panel de InfinityFree y sitio publicado.
+Plataforma de trabajo Se identificó un sitio de WordPress.com. Se necesitaba trabajar con WordPress instalado en InfinityFree. Captura del escritorio de WordPress.
+Tema Se instaló Studio Milano - Stitch Exact. Mantener la identidad visual del prototipo. Captura del tema activo.
+Contenido Se crearon páginas principales del sitio. Cumplir con la estructura solicitada. Captura de las 16 páginas publicadas.
+Blog Se incorporó la sección Blog y contenido de artículo. Dar contenido a la sección de noticias. Captura del artículo publicado.
+Política de privacidad Se creó y publicó la página. Incorporar la política solicitada. Captura del editor y estado publicado.
+Menú de navegación Se configuró el Menú Principal Studio Milano. Facilitar el acceso a las secciones. Captura del personalizador.
+Visualización de páginas Algunas páginas redirigen a Inicio. Es necesario corregir la navegación antes de la entrega. Capturas de las pruebas realizadas.
+Entradas de blog Falta comprobar que existan tres entradas publicadas. Cumplir el requisito de la evaluación. Pendiente de captura.
 
 ## 5. Plan B
 
